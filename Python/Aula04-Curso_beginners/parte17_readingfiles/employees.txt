@@ -2,4 +2,4 @@ Jim - Salesman
 Dwight - Salesman
 Pam - Receptionist
 Michael - Manager
-Oscar - Accountant
+Oscar - AccountantToby - Human Resources
